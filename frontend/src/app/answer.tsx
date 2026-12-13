@@ -11,7 +11,6 @@ type Citation = {
 
 export type ProvisionResponse = {
   answer: string;
-  checklist: string[];
   citations: Citation[];
   risk_level: "low" | "medium" | "high";
   professional_help_recommended: boolean;
@@ -43,16 +42,11 @@ function withCitations(text: string, sources: Citation[]) {
 }
 
 export function Answer({ response }: { response: ProvisionResponse }) {
-  const { citations, checklist, risk_level } = response;
+  const { citations, risk_level } = response;
   return (
     <article className="answer">
       <div>
-        <div className="section-bar">
-          <h2>Answer</h2>
-          {(citations.length > 0 || risk_level !== "low") && (
-            <span className="risk">Risk level · {risk_level}</span>
-          )}
-        </div>
+        <h2>Answer</h2>
         {response.insufficient_context && (
           <p className="notice">
             The available sources are insufficient for a complete answer.
@@ -67,17 +61,6 @@ export function Answer({ response }: { response: ProvisionResponse }) {
             Consult a qualified lawyer or accountant before acting on this
             information.
           </p>
-        )}
-        {checklist.length > 0 && (
-          <section className="checklist">
-            <h2>Next steps</h2>
-            {checklist.map((item, index) => (
-              <label key={index}>
-                <input type="checkbox" />
-                <span>{withCitations(item, citations)}</span>
-              </label>
-            ))}
-          </section>
         )}
       </div>
       <aside>

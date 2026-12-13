@@ -140,11 +140,7 @@ export default function Research({ sourceCount }: { sourceCount: number }) {
             : "Please try again.",
         );
       }
-      if (
-        !data?.answer ||
-        !Array.isArray(data.citations) ||
-        !Array.isArray(data.checklist)
-      ) {
+      if (!data?.answer || !Array.isArray(data.citations)) {
         throw new Error("The response was incomplete. Please try again.");
       }
       if (!controller.signal.aborted) setResponse(data);

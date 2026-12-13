@@ -147,16 +147,15 @@ textarea::placeholder { color: #a4a4a8; }
   justify-content: center;
   padding: 13px 20px;
   border-radius: 9px;
-  background: #f4443c;
+  background: #b33632;
   color: white;
   font-size: .96rem;
   line-height: 1.35;
   font-weight: 650;
 }
 .primary svg { stroke-width: 2; }
-.primary:enabled { background: #d73630; }
-.primary:enabled:hover { background: #c22e27; }
-.primary:disabled { cursor: default; }
+.primary:enabled:hover { background: #c33e38; }
+.primary:disabled { cursor: default; background: #813634; color: #ead9d8; }
 .composer .primary { margin-left: auto; }
 .examples { margin-top: 39px; }
 .section-bar { justify-content: space-between; gap: 10px; margin-bottom: 18px; }
@@ -205,7 +204,7 @@ dialog .primary { margin-top: 28px; width: 100%; }
 
 /* Answers */
 .result { padding: 52px 0 40px; overflow-wrap: anywhere; }
-.eyebrow, .risk { color: var(--muted); font-size: .86rem; }
+.eyebrow { color: var(--muted); font-size: .86rem; }
 .result h1 { font-size: clamp(2rem, 3.4vw, 3rem); text-wrap: pretty; line-height: 1.15; }
 .result > div:last-child { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 32px; }
 .pending { gap: 12px; }
@@ -225,14 +224,9 @@ dialog .primary { margin-top: 28px; width: 100%; }
 .answer-text { font-size: 1.06rem; line-height: 1.75; white-space: pre-line; }
 .reference { color: #ff766f; font-size: .85em; font-weight: 600; }
 .reference:hover { text-decoration: underline; }
-.checklist { margin-top: 28px; }
-.checklist h2, aside h2 { margin-bottom: 16px; }
-.checklist label, .citation { display: flex; align-items: baseline; gap: 12px; }
-.checklist label { cursor: pointer; padding-block: 7px; }
-.checklist input { accent-color: var(--red); width: 16px; height: 16px; flex-shrink: 0; }
-.checklist input:checked + span { color: var(--muted); }
+.answer h2 { margin-bottom: 16px; }
 aside p, small { color: var(--muted); }
-.citation { padding: 16px 0; border-top: 1px solid var(--line); }
+.citation { display: flex; align-items: baseline; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); }
 .citation svg { margin-left: auto; align-self: center; }
 small { display: block; margin-top: 5px; font-size: .83rem; }
 .citation:hover, .source:hover h2, .source:hover svg { color: var(--red); }

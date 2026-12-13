@@ -45,8 +45,7 @@ export default function AboutPage() {
           <p>
             Provision searches its library for relevant passages and uses them
             to draft an answer. Open the numbered citations to check the wording
-            and context. Where the sources support practical next steps, you’ll
-            also see a checklist.
+            and context.
           </p>
           <Link href="/">
             Ask a question <ArrowRight size={17} />

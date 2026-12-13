@@ -24,10 +24,8 @@ defaults to `http://127.0.0.1:8000`. To use another API host, set
 - On the first submission, review the disclaimer. Closing it leaves the
   question unsent. Agreeing sends the question to `/api/ask`.
 - Open numbered citations to check the underlying sources. Answers can
-  include a checklist, risk level, professional review recommendation, or
-  notice about missing evidence.
-- Each new question replaces the previous answer. Checklist selections are
-  local to that answer.
+  include a professional review recommendation or a notice about missing evidence.
+- Each new question replaces the previous answer.
 - Search [Sources](http://localhost:3000/sources) by keyword or filter by topic
   and jurisdiction. The library and home page count use enabled entries from
   the repository’s source catalog at build time.
