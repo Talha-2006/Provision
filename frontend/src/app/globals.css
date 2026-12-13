@@ -222,11 +222,13 @@ dialog .primary { margin-top: 28px; width: 100%; }
 .notice:has(svg) { display: flex; gap: 12px; align-items: center; }
 .answer { display: grid; grid-template-columns: 1.9fr 1fr; gap: 7%; }
 .answer-text { font-size: 1.06rem; line-height: 1.75; white-space: pre-line; }
+.reference, .citation > span { white-space: nowrap; }
 .reference { color: #ff766f; font-size: .85em; font-weight: 600; }
 .reference:hover { text-decoration: underline; }
 .answer h2 { margin-bottom: 16px; }
 aside p, small { color: var(--muted); }
 .citation { display: flex; align-items: baseline; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); }
+.citation > span { flex: none; font-variant-numeric: tabular-nums; }
 .citation svg { margin-left: auto; align-self: center; }
 small { display: block; margin-top: 5px; font-size: .83rem; }
 .citation:hover, .source:hover h2, .source:hover svg { color: var(--red); }
